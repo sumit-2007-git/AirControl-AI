@@ -1,0 +1,12 @@
+opencv-python>=4.9
+mediapipe>=0.10.30
+numpy>=1.26
+scikit-learn>=1.4
+joblib==1.4.2
+pyautogui==0.9.54
+screen-brightness-control==0.24.1
+
+# Windows only - system volume control (safe to leave installed on other OS;
+# pip will simply skip it if it's not compatible with your platform).
+pycaw==20240210; platform_system == "Windows"
+comtypes==1.4.5; platform_system == "Windows"
